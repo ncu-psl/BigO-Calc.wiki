@@ -1,5 +1,5 @@
 # C, Java
-if `C`, `Java` function does contain `while loop` and for loop match the following pattern.
+if `C`, `Java` function doesn't contain `while loop` and `for loop` match the following pattern.
 
 ## Define
 ```
